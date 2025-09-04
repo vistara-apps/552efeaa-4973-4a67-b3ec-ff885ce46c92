@@ -74,19 +74,19 @@ export function PortfolioOverview() {
 
       {/* Stats Grid */}
       <div className="grid grid-cols-4 gap-4">
-        <div className="bg-dark-700/50 rounded-lg p-4">
+        <div className="bg-slate-700/50 rounded-lg p-4">
           <div className="text-gray-400 text-sm mb-1">Experience</div>
           <div className="text-white font-semibold">£14.4 / platform</div>
         </div>
-        <div className="bg-dark-700/50 rounded-lg p-4">
+        <div className="bg-slate-700/50 rounded-lg p-4">
           <div className="text-gray-400 text-sm mb-1">Status</div>
           <div className="text-white font-semibold">11,906</div>
         </div>
-        <div className="bg-dark-700/50 rounded-lg p-4">
+        <div className="bg-slate-700/50 rounded-lg p-4">
           <div className="text-gray-400 text-sm mb-1">Accounts</div>
           <div className="text-white font-semibold">$365,695...</div>
         </div>
-        <div className="bg-dark-700/50 rounded-lg p-4">
+        <div className="bg-slate-700/50 rounded-lg p-4">
           <div className="text-gray-400 text-sm mb-1">Reward</div>
           <div className="text-white font-semibold">$11.4M</div>
         </div>

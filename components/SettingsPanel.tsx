@@ -9,7 +9,7 @@ import {
   Zap, 
   Database,
   ChevronRight,
-  Toggle
+  ToggleLeft
 } from 'lucide-react';
 
 interface SettingItem {
@@ -51,7 +51,7 @@ export function SettingsPanel() {
           return (
             <div
               key={setting.id}
-              className="flex items-center justify-between p-4 bg-dark-700/30 rounded-lg hover:bg-dark-700/50 transition-colors cursor-pointer"
+              className="flex items-center justify-between p-4 bg-slate-700/30 rounded-lg hover:bg-slate-700/50 transition-colors cursor-pointer"
               onClick={() => setting.type === 'toggle' && toggleSetting(setting.id)}
             >
               <div className="flex items-center space-x-3">
@@ -84,7 +84,7 @@ export function SettingsPanel() {
 
       {/* Additional Settings Sections */}
       <div className="mt-8 space-y-4">
-        <div className="border-t border-dark-700/50 pt-6">
+        <div className="border-t border-slate-700/50 pt-6">
           <h3 className="text-lg font-semibold text-white mb-4">Account</h3>
           <div className="space-y-3">
             <div className="flex items-center justify-between text-sm">
@@ -102,7 +102,7 @@ export function SettingsPanel() {
           </div>
         </div>
 
-        <div className="border-t border-dark-700/50 pt-6">
+        <div className="border-t border-slate-700/50 pt-6">
           <h3 className="text-lg font-semibold text-white mb-4">Preferences</h3>
           <div className="space-y-3">
             <div className="flex items-center justify-between text-sm">
